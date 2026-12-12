@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin
+Disallow: /account
+Disallow: /auth/callback
+Disallow: /wishlist
+Disallow: /cart
+Disallow: /checkout
+Disallow: /order-confirmation
+Disallow: /track-order
+
+Sitemap: https://nine7even.in/sitemap.xml

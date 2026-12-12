@@ -1,0 +1,27 @@
+{
+  "css.customData": [".vscode/tailwind.json"],
+  "css.lint.unknownAtRules": "ignore",
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  "cSpell.ignorePaths": [".agents/**", "dist/**", "node_modules/**", "supabase/*.sql"],
+  "cSpell.ignoreWords": [
+    "NINE7EVEN",
+    "nine7even",
+    "GSTIN",
+    "CGST",
+    "SGST",
+    "IGST",
+    "Offwhite",
+    "lookbook",
+    "unconfigured",
+    "uncosted",
+    "behance",
+    "delhivery",
+    "shiprocket",
+    "cashfree",
+    "razorpay",
+    "oversized",
+    "supabase"
+  ]
+}

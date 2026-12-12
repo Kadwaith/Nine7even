@@ -1,0 +1,43 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@theme",
+      "description": "Define Tailwind CSS v4 theme variables such as colors, fonts, and spacing tokens.",
+      "references": [
+        {
+          "name": "Tailwind CSS v4 Theme Variables",
+          "url": "https://tailwindcss.com/docs/theme"
+        }
+      ]
+    },
+    {
+      "name": "@utility",
+      "description": "Register a custom utility class in Tailwind CSS v4."
+    },
+    {
+      "name": "@variant",
+      "description": "Apply a Tailwind CSS v4 variant in custom CSS."
+    },
+    {
+      "name": "@custom-variant",
+      "description": "Define a custom variant in Tailwind CSS v4."
+    },
+    {
+      "name": "@source",
+      "description": "Specify additional source paths for Tailwind CSS v4 class detection."
+    },
+    {
+      "name": "@plugin",
+      "description": "Load a Tailwind CSS v4 JavaScript plugin."
+    },
+    {
+      "name": "@reference",
+      "description": "Reference theme variables and utilities in CSS modules or scoped stylesheets."
+    },
+    {
+      "name": "@apply",
+      "description": "Inline Tailwind utility classes into custom CSS rules."
+    }
+  ]
+}

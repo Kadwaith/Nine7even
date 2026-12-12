@@ -1,0 +1,132 @@
+@import 'tailwindcss';
+
+/* ============================================================================
+ * NINE7EVEN® Design System — Architectural Monograph Atelier Tokens
+ * Layer 1 (Primitives) -> Layer 2 (Semantic / Brand) -> Layer 3 (Components)
+ * ============================================================================ */
+@theme {
+  /* Layer 2: Brand & Semantic Colors (WCAG AA audited) */
+  --color-brand-black: #0a0a0a;
+  --color-brand-charcoal: #1e1e1c;
+  --color-brand-grey: #6e6a63;
+  --color-brand-muted: #55524c;
+  --color-brand-offwhite: #f2efe8;
+  --color-brand-surface: #e9e4da;
+  --color-brand-border: #d4cdc0;
+  --color-brand-white: #faf9f6;
+  --color-brand-moss: #3f4736;
+  --color-brand-accent: #8f6b3f;
+
+  /* Typography Roles */
+  --font-display: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-editorial: 'Instrument Serif', Georgia, serif;
+  --font-mono-tech: 'Space Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --palette-obsidian: #0a0a0a;
+  --palette-stone-white: #faf9f6;
+  --palette-alabaster: #f2efe8;
+  --palette-concrete: #d4cdc0;
+  --palette-slate: #55524c;
+  --palette-moss: #3f4736;
+  --palette-accent: #8f6b3f;
+
+  --radius-editorial: 0px;
+  --hairline-border: 1px solid var(--palette-concrete);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-brand-white);
+    color: var(--color-brand-black);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: rgba(10, 10, 10, 0.08);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-black);
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono-tech);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes n7-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.n7-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: n7-marquee 34s linear infinite;
+}
+
+.n7-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .n7-marquee-track {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
